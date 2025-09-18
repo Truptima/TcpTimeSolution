@@ -1,0 +1,14 @@
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\bin\Debug\net9.0\TcpTimeClient.exe
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\bin\Debug\net9.0\TcpTimeClient.deps.json
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\bin\Debug\net9.0\TcpTimeClient.runtimeconfig.json
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\bin\Debug\net9.0\TcpTimeClient.dll
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\bin\Debug\net9.0\TcpTimeClient.pdb
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.AssemblyInfoInputs.cache
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.AssemblyInfo.cs
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.csproj.CoreCompileInputs.cache
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.dll
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\refint\TcpTimeClient.dll
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.pdb
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\TcpTimeClient.genruntimeconfig.cache
+C:\Users\Trupti_1\TcpTimeSolution\TcpTimeClient\obj\Debug\net9.0\ref\TcpTimeClient.dll
